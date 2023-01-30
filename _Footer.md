@@ -25,4 +25,8 @@
 ### Lines were drawn with "pygame.draw.line", and was given a start, end, colour, and position.
 ### We used "font.render" to set the traits of the texts, then used "screen.blit" to display text at a certain position. This method was used for all text in the code.
 
+## Code for drawing Pac-man and ghosts:
+![image](https://user-images.githubusercontent.com/114832186/215465002-32765cb6-143c-4c63-b018-49f8b2069ace.png)
+### This is where the movement of Pac-man and the ghosts were set, and we set functions for the imported images to move and be rotated accordingly to the direction that the player would want. For this, "if" statements were used, and "screen.blit" would print these changes onto the screen. The center points for the ghosts were set, and hitboxes were given to them for contact. An image counter was used for Pac-man because it had more animations than the ghosts, which had no other expressions. 
+
 
