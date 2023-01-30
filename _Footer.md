@@ -61,11 +61,34 @@
 ### Here, the conditions were set so that if the powerUpActive was true, and the powerUpCounter was equal to 0 (player had the power-up), the images of the ghosts would change into the "scared" images. We used the same method that we imported the images that were already being used, and imported these new "scared" ghost images to replace them for a brief period of time. The speed of these ghosts was set to 3, but could change to 4 if the player's score was more than 2000. We also made it so that Pac-man could eat the ghosts 
 ### We used "if" statements for if a ghost was not eaten, and if a ghost was eaten by Pac-man.
 
-## Code for lives counter traits:
+## Code for lives counter traits without power-up:
 ![image](https://user-images.githubusercontent.com/114832186/215475618-524972b2-c960-4e03-86ce-50baa313ea5d.png)
 
 ### Here, we used "if" statements to declare that if powerUpActive was False, and all of the collision conditions were true, the player's lives would go down. We also made it so that the player would go back to the starting coordinates to respawn and start again. The ghosts would remain alive, and also be reset to their starting coordinates. We did this for all ghosts.
 ### This made it so that when Pac-man died, he would respawn, with one of his lives gone.
+
+## Code for lives and counter traits with power-up:
+![image](https://user-images.githubusercontent.com/114832186/215477013-97b5d0e9-7d0e-4406-831a-262c770a8946.png)
+
+### Here, we declared that if powerUpActive was true, and all of the collision conditions were met, ghostAlive would be set to false, and that ghost would be sent back to the coordinates of the box in the center to respawn. This was applied to all ghosts. The "ghost.fill(transparent) function was used for this.
+
+## Code for getting player inputs:
+![image](https://user-images.githubusercontent.com/114832186/215477872-ee19d99f-f387-4119-9ec9-1a5305229856.png)
+
+### Here, we used "pygame.event.get():" to get the player's input of the keyboard, and also used "if.event.type == pygame.QUIT:" incase the player wanted to quit the game. 
+### To activate the power-up, we used "if" to state that the power up counter had to be more than 0, and set the button to "E"
+### The directions of the ghosts would also change when the power-up is active, but only when the power-up is activated.
+
+## Code for more direction conditions and game ending:
+
+![image](https://user-images.githubusercontent.com/114832186/215478953-77c930c2-10f5-4ddb-a23c-9ab53755d89d.png)
+
+### Here, we made it so that for each direction, if the user went in one of them, that will be the new direction. 
+### An "if" statement was used to declare that if a direction was equal to i, or any direction, that will be the official direction at that point.
+### The tunnels at the far right and left of the boards will put Pac-man in another position when the player enters them. This was done by using "if" s
+to state that if Pac-man has exceeded the width of the board, we would do (width - 5), which would put Pac-man back on the other side of the board.
+### We used "pygame.display.flip()" to update the screen, and "pygame.quit()" to quit the game if the user lost or won.
+
 
 
 
