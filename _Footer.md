@@ -1,5 +1,6 @@
 ## Code for the game board: 
 ![image](https://user-images.githubusercontent.com/114832186/215457331-4933c859-9f14-4e48-a665-199374e53327.png)
+## This is the main stage for the game, and the placement of the numbers are directly related to the design.
 ## The 1's are for the pellets that Pac-Man will eat.
 ## The 3's are the walls.
 ## The 0's are the boxes for the text.
