@@ -84,7 +84,7 @@
 ![image](https://user-images.githubusercontent.com/114832186/215478953-77c930c2-10f5-4ddb-a23c-9ab53755d89d.png)
 
 ### Here, we made it so that for each direction, if the user went in one of them, that will be the new direction. 
-### An "if" statement was used to declare that if a direction was equal to i, or any direction, that will be the official direction at that point.
+### An if statement was used to declare that if a direction was equal to i, or any direction, that will be the official direction at that point.
 ### The tunnels at the far right and left of the boards will put Pac-man in another position when the player enters them. This was done by using "if" s
 to state that if Pac-man has exceeded the width of the board, we would do (width - 5), which would put Pac-man back on the other side of the board.
 ### We used "pygame.display.flip()" to update the screen, and "pygame.quit()" to quit the game if the user lost or won.
