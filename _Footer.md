@@ -18,4 +18,11 @@
 ### All data for the player are set to zero by using "__ = 0".
 ### The images for all 4 ghosts were imported by pasting the images into brackets, and scaling at a similar size to pac-man.
 
+## Code for defining everything on the board, scoreboard, and power-ups:
+![image](https://user-images.githubusercontent.com/114832186/215463260-794f2bf4-5c14-4f8e-a64a-3f4e87cedc4c.png)
+
+### Pellets were drawn with circles, which had all been set to certain widths, heights, colours, and positions. The power-ups were drawn similarly, but just with a larger size, and with flickering set to true.
+### Lines were drawn with "pygame.draw.line", and was given a start, end, colour, and position.
+### We used "font.render" to set the traits of the texts, then used "screen.blit" to display text at a certain position. This method was used for all text in the code.
+
 
