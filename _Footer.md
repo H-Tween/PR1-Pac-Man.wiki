@@ -58,8 +58,16 @@
 ## Code for the power-up conditions:
 ![image](https://user-images.githubusercontent.com/114832186/215473829-7475f1d5-cd23-45c2-99a8-9574d58ed5d4.png)
 
-### Here, the conditions were set so that if the powerUpActive was true, and the powerUpCounter was equal to 0 (player had the power-up), the images of the ghosts would change into the "scared" images. We used the same method that we imported the images that were already being used, and imported these new "scared" ghost images to replace them for a brief period of time. The speed of these ghosts was set to 3, but could change to 4 if the player's score was more than 2000. 
-### 
+### Here, the conditions were set so that if the powerUpActive was true, and the powerUpCounter was equal to 0 (player had the power-up), the images of the ghosts would change into the "scared" images. We used the same method that we imported the images that were already being used, and imported these new "scared" ghost images to replace them for a brief period of time. The speed of these ghosts was set to 3, but could change to 4 if the player's score was more than 2000. We also made it so that Pac-man could eat the ghosts 
+### We used "if" statements for if a ghost was not eaten, and if a ghost was eaten by Pac-man.
+
+## Code for lives counter traits:
+![image](https://user-images.githubusercontent.com/114832186/215475618-524972b2-c960-4e03-86ce-50baa313ea5d.png)
+
+### Here, we used "if" statements to declare that if powerUpActive was False, and all of the collision conditions were true, the player's lives would go down. We also made it so that the player would go back to the starting coordinates to respawn and start again. The ghosts would remain alive, and also be reset to their starting coordinates. We did this for all ghosts.
+### This made it so that when Pac-man died, he would respawn, with one of his lives gone.
+
+
 
 
 
