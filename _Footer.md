@@ -42,7 +42,24 @@
 
 ## Code for behaviours of ghosts:
 ![image](https://user-images.githubusercontent.com/114832186/215469207-70eaf35f-551c-4e23-81f2-68b499db3d8a.png)
+This is where the movement choices for the ghosts were set, and truth tables were used to set for every combination. The choice was set to random "randint(1,8)", and "if" statements were used so that there was a backup choice/method for direction if one was already taken. This was done for every possible direction, and set for every ghost, which were numbered. The speed of the ghosts would also be changed in some conditions, and the symbols "+" or "-" would do this, and "run" would be set to true.
 
+## Code for counters:
+![image](https://user-images.githubusercontent.com/114832186/215471015-1599f5a1-0c35-48be-9c29-ea5d7dec7738.png)
+
+### A "while" loop was running so the Pac-man images and flickering of power-ups would keep running until a target was met. An "else" statement gave the option to reset the counter, and to turn the flickering off and make power-ups disappear. 
+### The conditions for the end-of-game screen was also set using the "if" statement for flickering so the text for the game ending screen would flicker. An "else" statement was used so that there would be no flickering if something else happened.
+
+## Code for starting conditions:
+![image](https://user-images.githubusercontent.com/114832186/215472533-07aee224-3df9-430e-a5f5-ae34d9482bd5.png)
+### Here, we stated that if the counter was less than a certain number, the player would not be allowed to move unless it exceeded the number. This would make sure that the countdown for the game reached 0 before the game started. An "else if" statement was used so that the movement would also be halted if the game ended. An "else" statement was put so that movement wouldn't be halted until previous conditions were true.
+### The power-up timing was also set here, and was set so that they would last 10 seconds before wearing off. To take the ability off, the powerUpActive method would be set to False.
+
+## Code for the power-up conditions:
+![image](https://user-images.githubusercontent.com/114832186/215473829-7475f1d5-cd23-45c2-99a8-9574d58ed5d4.png)
+
+### Here, the conditions were set so that if the powerUpActive was true, and the powerUpCounter was equal to 0 (player had the power-up), the images of the ghosts would change into the "scared" images. We used the same method that we imported the images that were already being used, and imported these new "scared" ghost images to replace them for a brief period of time. The speed of these ghosts was set to 3, but could change to 4 if the player's score was more than 2000. 
+### 
 
 
 
