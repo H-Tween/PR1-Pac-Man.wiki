@@ -42,7 +42,7 @@
 
 ## Code for behaviours of ghosts:
 ![image](https://user-images.githubusercontent.com/114832186/215469207-70eaf35f-551c-4e23-81f2-68b499db3d8a.png)
-This is where the movement choices for the ghosts were set, and truth tables were used to set for every combination. The choice was set to random "randint(1,8)", and "if" statements were used so that there was a backup choice/method for direction if one was already taken. This was done for every possible direction, and set for every ghost, which were numbered. The speed of the ghosts would also be changed in some conditions, and the symbols "+" or "-" would do this, and "run" would be set to true.
+### This is where the movement choices for the ghosts were set, and truth tables were used to set for every combination. The choice was set to random "randint(1,8)", and "if" statements were used so that there was a backup choice/method for direction if one was already taken. This was done for every possible direction, and set for every ghost, which were numbered. The speed of the ghosts would also be changed in some conditions, and the symbols "+" or "-" would do this, and "run" would be set to true.
 
 ## Code for counters:
 ![image](https://user-images.githubusercontent.com/114832186/215471015-1599f5a1-0c35-48be-9c29-ea5d7dec7738.png)
